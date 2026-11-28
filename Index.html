@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prediction With Gyan — Free Telegram Channel</title>
+  <meta name="description" content="Join Prediction With Gyan's free Telegram channel for instant access to predictions and updates." />
+  
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1849166016210605');
+    fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1849166016210605&ev=PageView&noscript=1"
+    />
+  </noscript>
+  <!-- End Meta Pixel Code -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      font-family: "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(52rem 38rem at 5% 10%, rgba(85, 20, 10, 0.5), transparent 70%),
+                  radial-gradient(52rem 38rem at 100% 100%, rgba(95, 25, 10, 0.35), transparent 70%),
+                  #110907;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+      overflow-x: hidden;
+    }
+
+    .prediction-card {
+      width: min(100%, 540px);
+      background: linear-gradient(155deg, #e33618 0%, #c92308 55%, #a61b05 100%);
+      border: 1px solid rgba(255, 200, 140, 0.38);
+      border-radius: 36px;
+      box-shadow: 0 25px 80px -25px rgba(227, 54, 24, 0.6), 0 0 40px rgba(0, 0, 0, 0.5);
+      padding: 34px 24px 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      animation: cardEnter 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes cardEnter {
+      from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .logo-frame {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid #ffd43f;
+      background: #ffd43f;
+      box-shadow: 0 0 30px rgba(255, 212, 63, 0.45);
+      overflow: hidden;
+      flex-shrink: 0;
+      animation: pulseGlow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes pulseGlow {
+      from {
+        box-shadow: 0 0 22px rgba(255, 212, 63, 0.4);
+      }
+      to {
+        box-shadow: 0 0 38px rgba(255, 212, 63, 0.7);
+      }
+    }
+
+    .logo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .brand-name {
+      margin-top: 14px;
+      font-size: 16px;
+      font-weight: 900;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .top-badge-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 800;
+      transition: transform 0.16s ease, background 0.16s ease;
+    }
+
+    .top-badge-btn:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .top-badge-btn svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .heading {
+      margin-top: 12px;
+      font-size: 46px;
+      font-weight: 900;
+      line-height: 1.22;
+      color: #ffffff;
+    }
+
+    .amount {
+      display: block;
+      color: #ffd43f;
+      font-size: 46px;
+      font-weight: 900;
+      line-height: 1.22;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.25);
+    }
+
+    .desc {
+      margin-top: 18px;
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.5;
+      color: #ffffff;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .main-cta-btn {
+      width: 100%;
+      min-height: 78px;
+      margin-top: 26px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 5px solid rgba(255, 255, 255, 0.55);
+      background: #ffffff;
+      color: #c92308;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      animation: ctaBounce 2.5s infinite;
+    }
+
+    @keyframes ctaBounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+
+    .main-cta-btn:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .main-cta-btn svg {
+      width: 24px;
+      height: 24px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .benefits-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      width: 100%;
+      margin-top: 22px;
+      padding: 0;
+    }
+
+    .benefits-list li {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .benefits-list svg {
+      width: 18px;
+      height: 18px;
+      stroke: #ffffff;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    .ads-credit {
+      margin-top: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 42px;
+      padding: 0 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 13px;
+      text-decoration: none;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .ads-credit:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+    }
+
+    .ads-credit strong {
+      color: #ffd43f;
+      font-weight: 800;
+    }
+
+    .ads-credit svg {
+      width: 15px;
+      height: 15px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Mobile Responsive Optimizations */
+    @media (max-width: 480px) {
+      body {
+        padding: 12px 10px 16px;
+      }
+
+      .prediction-card {
+        width: min(100%, 350px);
+        padding: 20px 16px 18px;
+        border-radius: 28px;
+      }
+
+      .logo-frame {
+        width: 100px;
+        height: 100px;
+      }
+
+      .brand-name {
+        margin-top: 8px;
+        font-size: 13px;
+      }
+
+      .top-badge-btn {
+        min-height: 40px;
+        margin-top: 12px;
+        padding: 0 14px;
+        font-size: 13px;
+        gap: 6px;
+      }
+
+      .top-badge-btn svg {
+        width: 16px;
+        height: 16px;
+      }
+
+      .heading {
+        margin-top: 8px;
+        font-size: 34px;
+      }
+
+      .amount {
+        font-size: 34px;
+      }
+
+      .desc {
+        margin-top: 12px;
+        font-size: 13px;
+        line-height: 1.4;
+      }
+
+      .main-cta-btn {
+        min-height: 60px;
+        margin-top: 16px;
+        padding: 10px 12px;
+        font-size: 15px;
+        gap: 8px;
+      }
+
+      .main-cta-btn svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .benefits-list {
+        margin-top: 14px;
+        gap: 4px;
+      }
+
+      .benefits-list li {
+        font-size: 11px;
+        gap: 3px;
+      }
+
+      .benefits-list svg {
+        width: 14px;
+        height: 14px;
+      }
+
+      .ads-credit {
+        min-height: 38px;
+        margin-top: 14px;
+        padding: 0 14px;
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="prediction-card">
+    <div class="logo-frame">
+      <img 
+        src="https://id-preview--24c3dd6c-5a3f-4c0a-ae68-52ef3f2ee1f3.lovable.app/__l5e/assets-v1/f82fc6fe-14a9-4034-8f95-f2b2222bf3ea/prediction-with-gyan.jpg" 
+        alt="Prediction With Gyan" 
+        loading="eager"
+        onerror="this.src='prediction-with-gyan.jpg'"
+      />
+    </div>
+
+    <p class="brand-name">PREDICTION WITH GYAN</p>
+
+    <a class="top-badge-btn" href="https://t.me/+3nGVb8NvxM5hODU1" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path><path d="M10 21h4"></path></svg>
+      <span>अभी JOIN करें — FREE!</span>
+    </a>
+
+    <h1 class="heading">
+      रोज़ कमाएँ
+      <span class="amount">₹5,000 –<br />₹10,000</span>
+    </h1>
+
+    <div class="desc">
+      <span>📲 अभी हमारे FREE Telegram channel</span>
+      <span>से जुड़ें और कमाना शुरू करें!</span>
+    </div>
+
+    <a class="main-cta-btn" href="https://t.me/+3nGVb8NvxM5hODU1" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg>
+      <span>🚀 JOIN NOW — IT'S FREE!</span>
+    </a>
+
+    <ul class="benefits-list">
+      <li>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"></circle><path d="m8.5 12 2.25 2.25L15.75 9"></path></svg>
+        <span>No Fees</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"></circle><path d="m8.5 12 2.25 2.25L15.75 9"></path></svg>
+        <span>Instant Access</span>
+      </li>
+      <li>
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"></circle><path d="m8.5 12 2.25 2.25L15.75 9"></path></svg>
+        <span>50K+ Members</span>
+      </li>
+    </ul>
+  </main>
+
+  <a class="ads-credit" href="https://t.me/+7hIeGzev6i45OTE9" target="_blank" rel="noopener noreferrer">
+    <span>Ads Setup by</span>
+    <strong>Labs Advertising</strong>
+    <svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>
+  </a>
+
+</body>
+</html>
